@@ -7,8 +7,6 @@
 
 - 👯 I’m looking to collaborate on [Aarg](https://aarg-tawny.vercel.app/)
 
-- 🤝 I’m looking for help with [smart stock](https://smart-stock-ai-eta.vercel.app/)
-
 - 👨‍💻 All of my projects are available at [Codergirl-cyber · she/her](Codergirl-cyber · she/her)
 
 - 📫 How to reach me **shrutibhute24@gmail.com**
