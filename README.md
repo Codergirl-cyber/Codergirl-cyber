@@ -5,8 +5,6 @@
 
 - 🌱 I’m currently learning **UI/UX DESIGN**
 
-- 👯 I’m looking to collaborate on [Aarg](https://aarg-tawny.vercel.app/)
-
 - 👨‍💻 All of my projects are available at [Codergirl-cyber · she/her](Codergirl-cyber · she/her)
 
 - 📫 How to reach me **shrutibhute24@gmail.com**
