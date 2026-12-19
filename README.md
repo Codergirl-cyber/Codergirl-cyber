@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [Codergirl-cyber · she/her](Codergirl-cyber · she/her)
 
-- 📫 How to reach me **shrutibhute24@gmail.com**
+- 📫 How to reach me **shruti.bhute@aissmsioit.org**
 
 - ⚡ Fun fact **24/7 ON**
 
