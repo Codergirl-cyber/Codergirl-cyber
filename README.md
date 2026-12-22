@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **UI/UX DESIGN**
 
-- I love to read research papers.
+- 📄I love to read research papers.
 
 - 👨‍💻 All of my projects are available at [Codergirl-cyber · she/her](Codergirl-cyber · she/her)
 
